@@ -1,16 +1,25 @@
 # 🎮 Console RPG Game Module Wiki
 
-Bienvenue sur le Wiki officiel du module **Console RPG Game**.  
-Ce module Python permet de créer un **RPG jouable dans la console**, avec un menu interactif, un personnage déplaçable et des murs personnalisables.
+Welcome to the official Wiki of the **Console RPG Game** Python module!  
+
+This module allows you to create a **console-based RPG**, with an interactive menu, a movable character, customizable walls, and simple animations.
 
 ---
 
-## 📚 Contenu du Wiki
+## 📚 Wiki Overview
 
-- [Getting Started](Getting-Started) – Comment installer et lancer le module.  
-- [Quick Example](Quick-Example) – Exemple simple pour commencer rapidement.  
-- [Menu Customization](Menu-Customization) – Comment créer et gérer un menu.  
-- [Game Mechanics](Game-Mechanics) – Déplacement, murs, skins et textes.  
-- [Advanced Features](Advanced-Features) – Multi-threading, animations, astuces.  
-- [FAQ](FAQ) – Questions fréquentes.  
-- [License](License) – Informations sur la licence MIT.
+- [Getting Started](Getting-Started) – How to install and launch the module.  
+- [Quick Example](Quick-Example) – Simple example to get started quickly.  
+- [Menu Customization](Menu-Customization) – How to create and manage a menu.  
+- [Game Mechanics](Game-Mechanics) – Movement, walls, skins, and texts.  
+- [Advanced Features](Advanced-Features) – Multi-threading, animations, tips.  
+- [FAQ](FAQ) – Frequently asked questions.  
+- [License](License) – MIT License information.
+
+---
+
+## 🎯 Tips
+
+- Explore all pages to learn how to customize the menu, the map, and the gameplay.  
+- Use the examples provided to get started quickly.  
+- The module is lightweight, works in console, and requires Python 3.8+.
