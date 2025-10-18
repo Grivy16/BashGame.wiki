@@ -14,7 +14,7 @@ Il est interactif et permet de gérer un menu, des murs, un personnage animé et
 
 ## Structure du Wiki :
 - [Accueil](#)
-- [Classe Game](#classe-game)
+- [Classe Game](#Classe-Game)
 - [Méthodes du Menu](#méthodes-du-menu)
 - [Méthodes du Jeu](#méthodes-du-jeu)
 - [Exemples d'utilisation](#exemples-dutilisation)
