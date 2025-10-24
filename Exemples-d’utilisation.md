@@ -4,13 +4,12 @@
 
 ```python
 from BashGame import Game
-import threading, time
 
 game = Game()
 game.menu_items = ['Start', 'Option', "Quit"]
 
 def demo_start():
-    threading.Thread(target=say_text, args=("Bonjour !",), daemon=True).start()
+    game.set_text("top", "Hello world.")
     game.start_game()
 
 def option():
@@ -24,3 +23,7 @@ game.add_vertical_wall(5,10)
 game.add_horizontal_wall(6,5)
 
 game.start()
+```
+
+![ezgif-557f74be7b55d8](https://github.com/user-attachments/assets/39e89a13-73b5-4eed-9875-39a0673f7fb9)
+## 
