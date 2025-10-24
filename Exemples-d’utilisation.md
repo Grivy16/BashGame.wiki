@@ -25,5 +25,5 @@ game.add_horizontal_wall(6,5)
 game.start()
 ```
 
-![ezgif-557f74be7b55d8](https://github.com/user-attachments/assets/39e89a13-73b5-4eed-9875-39a0673f7fb9)
-## 
+![ezgif-5bed65e96b7e36](https://github.com/user-attachments/assets/e18f694c-53cd-4003-9255-afc7c57467c8)
+ 
