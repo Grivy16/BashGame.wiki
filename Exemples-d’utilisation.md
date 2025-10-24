@@ -3,7 +3,7 @@
 ### Créer un jeu simple avec menu
 
 ```python
-from main import Game
+from BashGame import Game
 import threading, time
 
 game = Game()
